@@ -1,13 +1,13 @@
 
 ## Features of the Very Model of a Modern Skyblock Mod
 
-#### First of all, some things this mod is **not** intended to be:
+### First of all, some things this mod is **not** intended to be:
 
 * A complete sky block modpack -- If I do that it will be as a modpack so I can stand on the shoulders of giants.
 * Just a rehash of the various Forge sky block mods -- I have not played them and therefore I do not know what they do.  =)
 * Closed source -- If you want the things above, just fork my mod and have at it; I'm looking forward to playing your mod.
 
-#### Now for the fun stuff; what does this mod do?
+### Now for the fun stuff; what does this mod do?
 
 * Skylark suppresses all Overworld generation except biome selection.  At this time it does not suppress Nether or End generation.
 * This is not Minecraft's Void generation; biomes are still placed throughout the Overworld.  This means f.e. you might find a flower forest biome and get lots of dyes using your bonemeal farm.  If you make land in a frozen biome you can probably find strays.  Etc.
