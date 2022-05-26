@@ -62,7 +62,7 @@ spawnPlatform = ["acacia", "azalea_tree", "birch", "dark_oak", "fancy_oak", "fan
 # spawnRingRadius
 #
 # This is the distance from origin (0, 0) to the circle on which player spawn positions will be allocated.
-# The placement pattern is similar to E, W, N, S, NE, SE, SW, NW, NNE, ENE, ESE, SSE, SSW, wSW, WNW, NNW.
+# The placement pattern is similar to E, W, N, S, NE, SE, SW, NW, NNE, ENE, ESE, SSE, SSW, WSW, WNW, NNW.
 #
 # Setting the radius to 0 (its default value) causes all players to spawn on a single feature at the origin.
 # This or fairly small radius values are the only way to have spawn points in fully force loaded chunks.
