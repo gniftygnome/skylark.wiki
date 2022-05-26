@@ -7,4 +7,4 @@ Skylark is a generation and utility mod for Fabric sky block games.
 ## Documentation
 
 * [What can this mod do?](https://github.com/gniftygnome/skylark/wiki/Skylark-Features)
-* 
+* [Configuration](https://github.com/gniftygnome/skylark/wiki/Configuration)
