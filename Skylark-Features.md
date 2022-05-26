@@ -1,7 +1,7 @@
 
 ## Features of the Very Model of a Modern Skyblock Mod
 
-### First of all, some things this mod is **not** intended to be:
+### First of all, some things this mod is *not* intended to be:
 
 * A complete sky block modpack -- If I do that it will be as a modpack so I can stand on the shoulders of giants.
 * Just a rehash of the various Forge sky block mods -- I have not played them and therefore I do not know what they do.  =)
