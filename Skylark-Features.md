@@ -1,7 +1,7 @@
 
 ## Features of the Very Model of a Modern Skyblock Mod
 
-First of all, some things this mod is not intended to be:
+First of all, some things this mod is **not** intended to be:
 
 * A complete sky block modpack -- If I do that it will be as a modpack so I can stand on the shoulders of giants.
 * Just a rehash of the various Forge sky block mods -- I have not played them and therefore I do not know what they do.  =)
@@ -9,8 +9,8 @@ First of all, some things this mod is not intended to be:
 
 Now for the fun stuff; what does this mod do?
 
-* Skylark suppresses all *Overworld* generation except biome selection.  At this time it does not suppress Nether or End generation.
-* This is not Void generation; biomes are still placed throughout the Overworld.  This means f.e. you might find a flower forest biome and get lots of dyes using your bonemeal farm.  If you make land in a frozen biome you can probably find strays.  Etc.
+* Skylark suppresses all Overworld generation except biome selection.  At this time it does not suppress Nether or End generation.
+* This is not Minecraft's Void generation; biomes are still placed throughout the Overworld.  This means f.e. you might find a flower forest biome and get lots of dyes using your bonemeal farm.  If you make land in a frozen biome you can probably find strays.  Etc.
 * If you can get into the Nether it makes finding biomes easier, because each new Nether portal in the Overworld is also a beach-head where you can place blocks...
 
 * Skylark is designed to be a multiplayer mod.  It has features to improve multiplayer sky block play, and it will get more over time.
