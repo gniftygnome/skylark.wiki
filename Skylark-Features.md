@@ -23,4 +23,4 @@
 * Skylark has configurable spawn features.  At this time, it can place any single block or any (non-structure) feature that does not have restrictive placement requirements.
 * Give a list of features and Skylark will select a random one.  By default a random tree type is selected for each spawn point.
 * Placement height is also adjustable (default is 120).
-* I have not looked into it yet but I hope to be able to place structures as spawn features in 1.19.
+* I hope to be able to place structures as spawn features in 1.19, but Mojang has made this more difficult than I hoped so it will take a while longer to implement.
