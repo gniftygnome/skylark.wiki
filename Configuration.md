@@ -3,7 +3,7 @@
 
 ## How it works
 
-Skylark is intended to be a pure server-side mod, at least for now.  Therefore there is not configuration GUI.  Instead you will need to configure the mod via its configuration file (typically in the server's home directory under a sub-directory named `config`).  The file will be named `skylark.toml`.  See further below for an example configuration you can use if you want to preconfigure the mod.
+Skylark is intended to be a pure server-side mod, at least for now.  Therefore there is no configuration GUI.  Instead you will need to configure the mod via its configuration file (typically in the server's home directory under a sub-directory named `config`).  The file will be named `skylark.toml`.  See further below for an example configuration you can use if you want to preconfigure the mod.
 
 
 ## Configuration options
