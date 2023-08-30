@@ -38,6 +38,16 @@ Example:
 `spawnHeight = 88`
 
 
+### starterChest
+
+An array describing the item slots of a single chest (i.e. up to 27 values) from top left to bottom right.  Slots can be empty (`""`).  The format is a Minecraft Item Identifier optionally followed by a semi-colon (`;`) and quantity of the item.  Quantities will be limited to the range from 1 to the maximum stack size of the item.
+
+Default: []
+
+Example:
+`starterChest = ["minecraft:grass_block", "", "netherrack;16", "cinderscapes:rose_quartz;9"]`
+
+
 ## Example configuration
 
 Here's the default configuration, with comments.  You can use this file to configure Skylark ... but Cloth Config will delete all the comments.  If you know how to disable that, please tell me...
@@ -49,8 +59,8 @@ Here's the default configuration, with comments.  You can use this file to confi
 
 # spawnPlatform
 #
-# This is the list of features Skylark will randomly select from whenever it needs to place a spawn platform.
-# Features should be valid Minecraft Identifiers.  You can omit "minecraft:" if you like.
+# The list of blocks, features, and/or structures Skylark will randomly select from whenever it needs to
+# place a spawn platform.  Values should be valid Minecraft Identifiers.  You can omit "minecraft:" if you like.
 #
 # Valid feature types as of this writing:
 #   Any solid block.  The spawn feature will be placed as just one of the selected block.
@@ -76,4 +86,12 @@ spawnRingRadius = 0
 # of the world.  (Practically speaking, keep it between -60 and 200 and it should be fine.)
 #
 spawnHeight = 120
+
+# starterChest
+#
+# An array of up to 27 chest slots from the top left to the bottom right.  Each slot contains an Item ID and
+# optionally a semi-colon (`;`) followed by the quantity of the item.  Items cannot yet have JSON properties
+# (so you cannot provide f.e. an enchanted sword).  An empty array (the default) does not generate a chest.
+#
+starterChest = []
 ```
