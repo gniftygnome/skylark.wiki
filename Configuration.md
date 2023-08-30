@@ -15,7 +15,7 @@ ArrayList of String values which should each be valid Minecraft Identifiers for 
 The default is a long list of Minecraft tree types.
 
 Example:
-`spawnPlatform = ["minecraft:grass_block", "dark_oak"]`
+`spawnPlatform = ["minecraft:grass_block", "dark_oak", "traverse:orange_autumnal_tree"]`
 
 
 ### spawnRingRadius
