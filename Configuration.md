@@ -12,6 +12,11 @@ Skylark is intended to be a pure server-side mod, at least for now.  Therefore t
 
 ArrayList of String values which should each be valid Minecraft Identifiers for a placeable feature.  Technically, they must be configured features, not placed features, but you can ignore this if you do not know what it means.
 
+Skylark provides three basic spawn platform structures for those who want a little more at the start of the game.
+* `skylark:sky_island_small` - The classic small patch of grass with one small oak tree.
+* `skylark:sky_island_medium` - A larger spawn island with a small safety structure but relatively few resources.
+* `skylark:sky_island_large` - A big spawn island with loads of starting resources.
+
 The default is a long list of Minecraft tree types.
 
 Example:
