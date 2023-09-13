@@ -41,7 +41,7 @@ For the most part, use of commands is only necessary when the server operator is
 
 ### Configuration of custom teams
 
-A four-person game where two players are placed in each team might be configured as follows.  The `separateTeams` configuration option should be left at its default (false), and in most cases the operator will want to set the `spawnRingRadius` configuration option to some positive value giving the teams sufficient separation.  Once the game is running and all players have logged in, the following sequence of commands would separate the players and relocate all players to their spawn points.
+A four-person game where two players are placed in each team might be configured as follows.  The `separateTeams` configuration option (see [Configuration](https://github.com/gniftygnome/skylark/wiki/Configuration)) should be left at its default (false), and in most cases the operator will want to set the `spawnRingRadius` configuration option to some positive value giving the teams sufficient separation.  Once the game is running and all players have logged in, the following sequence of commands would separate the players and relocate all players to their spawn points.
 
 ```
 /team add red "Red Team"
