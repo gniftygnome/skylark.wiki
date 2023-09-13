@@ -25,7 +25,7 @@ Example:
 
 ### separateTeams
 
-A boolean value determining whether new users are placed in a single default team or in an automatically generated individual team when joining the game.  This option is primarily intended to facilitate ad-hoc group play without requiring an operator to manage teams.  For the best results, this option should be left at its default value (false) when the server operator intends to use custom scoreboard teams for grouping players.  Players can then spawn initially on the central feature, be grouped, and be teleported to their team feature.
+A boolean value determining whether new users are placed in a single default team or in an automatically generated individual team when joining the game.  This option is primarily intended to facilitate ad-hoc group play without requiring an operator to manage teams.  For the best results, this option should be left at its default value (false) when the server operator intends to use custom scoreboard teams for grouping players (see [Commands](https://github.com/gniftygnome/skylark/wiki/Commands).  Players can then spawn initially on the central feature, be grouped, and be teleported to their team feature.
 
 Default: false
 
