@@ -15,7 +15,7 @@ Skylark provides a rudimentary help system.  Users can request an overview via t
 
 Skylark's team commands allow inspection of Skylark's view of player team membership (including both scoreboard teams and Skylark's automatic teams for non-scoreboard-team players).  It is also possible for the administrator to modify a team's default spawn point.
 
-* `/skylark team list` - List the teams, their default spawn point (operators only), and their currently-logged-in membership.
+* `/skylark team list [names]` - List the teams, their default spawn point (operators only), and their currently-logged-in membership.
 * `/skylark team list keys` - The same listing as above, but teams and players are shown by the keys needed for configuration instead of by their display name.
 * `/skylark team spawn <teamkey> <BlockPosition>` - Change the spawn point of the <teamkey> team to a new position.  The value of <teamkey> should be present in the output of `/skylark team list keys`.
 
