@@ -17,6 +17,7 @@
 
 * Skylark is designed to be a multiplayer mod.  It has features to improve multiplayer sky block play, and it will get more over time.
 * You can spawn all the players on a single tree and work together.  You can spawn them in a ring 1000 blocks from the origin and maybe not work together so much...
+* Players can be grouped using Minecraft scoreboard teams and then teleported to their team spawn points using operator commands.
 * A feature is placed at each spawn point and when users are spawned in different locations, Skylark tracks their individual spawn points so they will respawn at their spawn point instead of at the origin.
 <br />
 
