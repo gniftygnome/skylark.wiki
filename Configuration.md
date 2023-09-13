@@ -23,6 +23,16 @@ Example:
 `spawnPlatform = ["minecraft:grass_block", "dark_oak", "traverse:orange_autumnal_tree"]`
 
 
+### separateTeams
+
+A boolean value determining whether new users are placed in a single default team or in an automatically generated individual team when joining the game.  This option is primarily intended to facilitate ad-hoc group play without requiring an operator to manage teams.  For the best results, this option should be left at its default value (false) when the server operator intends to use custom scoreboard teams for grouping players.  Players can then spawn initially on the central feature, be grouped, and be teleported to their team feature.
+
+Default: false
+
+Example:
+`separateTeams = true`
+
+
 ### spawnRingRadius
 
 Distance from the origin (0, 0) to the ring where players' starting features are placed.  Players will be spawned as far apart as possible given existing placements in the ring (f.e., the first two players will be 2 * spawnRingRadius apart).  Do not specify a negative number.  The special case value `0` means to place all players on a single feature at the origin.
