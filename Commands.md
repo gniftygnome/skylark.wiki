@@ -34,3 +34,23 @@ Instead of implementing its own general-purpose team system, Skylark uses Minecr
 * `/team join <teamname> <PlayerName>` - Join `<PlayerName>` to the `<teamname>` team (entity selectors can also be used).
 * `/team list` - List the current scoreboard teams.
 * `/team modify <teamname> ...` - Modify various scoreboard team options (not strictly relevant for Skylark).
+
+## Examples
+
+For the most part, use of commands is only necessary when the server operator is using custom scoreboard teams.  In the default single-team mode and when using the `separateTeams` configuration option without any custom teams, commands are not required.
+
+### Configuration of custom teams
+
+A four-person game where two players are placed in each team might be configured as follows.  The `separateTeams` configuration option should be left at its default (false), and in most cases the operator will want to set the `spawnRingRadius` configuration option to some positive value giving the teams sufficient separation.  Once the game is running and all players have logged in, the following sequence of commands would separate the players and relocate all players to their spawn points.
+
+```
+/team add red "Red Team"
+/team add blue "Blue Team"
+/team join red Bob
+/team join red Joe
+/team join blue Bruce
+/team join blue Jerry
+
+/skylark team list keys
+/skylark teleport spawn @a
+```
