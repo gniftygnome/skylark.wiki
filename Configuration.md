@@ -80,9 +80,18 @@ Here's the default configuration, with comments.  You can use this file to confi
 # Valid feature types as of this writing:
 #   Any solid block.  The spawn feature will be placed as just one of the selected block.
 #   Any configured feature.  F.e. trees, shrubs, cactus, etc.  (But watch out if it breaks for lack of soil.)
-#   Structure features are not supported at this time.
+#   Any structure, but many structures do not generate well without existing blocks.
 #
 spawnPlatform = ["acacia", "azalea_tree", "birch", "dark_oak", "fancy_oak", "fancy_oak_bees", "jungle_tree", "mangrove", "tall_mangrove", "mega_jungle_tree", "mega_pine", "mega_spruce", "oak", "pine", "spruce", "super_birch_bees"]
+
+# separateTeams
+#
+# If this setting is true, players will each automatically be placed in their own automatically created team
+# when they first join the game.  This setting is good for small ad-hoc games where everyone should have
+# their own default spawn point.  For more complex team arrangements, or if spawnRingRadius is not 0, this
+# option should generally be set to false.
+#
+separateTeams = false
 
 # spawnRingRadius
 #
