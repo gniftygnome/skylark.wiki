@@ -17,7 +17,7 @@ Skylark's team commands allow inspection of Skylark's view of player team member
 
 * `/skylark team list [names]` - List the teams, their default spawn point (operators only), and their currently-logged-in membership.
 * `/skylark team list keys` - The same listing as above, but teams and players are shown by the keys needed for configuration instead of by their display name.
-* `/skylark team spawn <teamkey> <BlockPosition>` - Change the spawn point of the <teamkey> team to a new position.  The value of &lt;teamkey&gt; should be present in the output of `/skylark team list keys`.
+* `/skylark team spawn <teamkey> <BlockPosition>` - Change the spawn point of the <teamkey> team to a new position.  The value of `<teamkey>` should be present in the output of `/skylark team list keys`.
 
 ### Teleport
 
